@@ -1,0 +1,76 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "Model": "Gradient Boosting",
+    "MAE": 1.92,
+    "RMSE": 2.736,
+    "R2": 0.9305
+  },
+  "all_results": [
+    {
+      "Model": "Gradient Boosting",
+      "MAE": 1.92,
+      "RMSE": 2.736,
+      "R2": 0.9305
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 1.975,
+      "RMSE": 2.844,
+      "R2": 0.9249
+    },
+    {
+      "Model": "CatBoost",
+      "MAE": 2.15,
+      "RMSE": 2.917,
+      "R2": 0.921
+    },
+    {
+      "Model": "LightGBM",
+      "MAE": 2.113,
+      "RMSE": 2.931,
+      "R2": 0.9202
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 2.035,
+      "RMSE": 2.993,
+      "R2": 0.9169
+    },
+    {
+      "Model": "Extra Trees",
+      "MAE": 2.144,
+      "RMSE": 3.517,
+      "R2": 0.8852
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 4.14,
+      "RMSE": 5.392,
+      "R2": 0.7302
+    },
+    {
+      "Model": "Ridge",
+      "MAE": 4.141,
+      "RMSE": 5.393,
+      "R2": 0.7301
+    }
+  ],
+  "n_train": 1294,
+  "n_test": 324,
+  "cat_cols": [
+    "food_type",
+    "event_type",
+    "storage",
+    "purchase_history",
+    "seasonality",
+    "prep_method",
+    "location",
+    "pricing"
+  ],
+  "num_cols": [
+    "num_guests",
+    "qty_food",
+    "guests_per_qty"
+  ]
+}
